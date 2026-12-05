@@ -1,0 +1,22 @@
+{
+  "name": "Felege Selam Sunday School",
+  "short_name": "Felege Selam",
+  "description": "Attendance, student IDs and announcements for Felege Selam Sunday School, Woldia.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a223c",
+  "theme_color": "#0a223c",
+  "lang": "en",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Check-in", "url": "./#checkin", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Register a student", "url": "./#register", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Digital ID", "url": "./#ids", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}
+  ]
+}
